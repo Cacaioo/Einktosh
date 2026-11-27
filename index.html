@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<!--
+  ╔═══════════════════════════════════════════════════════════════════════╗
+  ║  EINKTOSH WEBSITE · index.html                                        ║
+  ║                                                                       ║
+  ║  GOOGLE PLAY LINK: the Play Store link goes in TWO places on this     ║
+  ║  page. Search this file for  PLAY-STORE-LINK  and replace each        ║
+  ║  href="#PLAY-STORE-LINK" with the app's Google Play address:          ║
+  ║                                                                       ║
+  ║    https://play.google.com/store/apps/details?id=com.cacaio.einktosh  ║
+  ║                                                                       ║
+  ║    1. Hero button ("Get it on Google Play", top of the page)          ║
+  ║    2. Download button (the "Get Einktosh" window, bottom of page)     ║
+  ║                                                                       ║
+  ║  Files this page needs (keep them next to index.html):                ║
+  ║    assets/home-screen.png, assets/reader-page.png,                    ║
+  ║    assets/fonts/libron-regular.woff, assets/fonts/libron-bold.woff,   ║
+  ║    privacy-policy.html                                                ║
+  ╚═══════════════════════════════════════════════════════════════════════╝
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einktosh · E-Ink home launcher and RSS reader for Android</title>
+<meta name="description" content="Einktosh is a home launcher and RSS reader for Android E-Ink devices: a calm black-and-white desktop inspired by early Macintosh system software. No ads, no account, no tracking.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#E9E0C8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Einktosh · E-Ink home launcher and RSS reader">
+<meta property="og:description" content="A calm black-and-white desktop and RSS reader for Android E-Ink devices. No ads, no account, no tracking.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22' shape-rendering='crispEdges'%3E%3Cpath fill='%23E9E0C8' d='M1 1h3v1h-3zM1 2h3v1h-3zM6 2h14v1h-14zM1 3h3v1h-3zM6 3h14v1h-14zM1 4h3v1h-3zM6 4h1v1h-1zM19 4h1v1h-1zM1 5h3v1h-3zM6 5h14v1h-14zM1 6h1v1h-1zM3 6h1v1h-1zM6 6h1v1h-1zM17 6h3v1h-3zM1 7h1v1h-1zM3 7h1v1h-1zM6 7h14v1h-14zM1 8h1v1h-1zM3 8h1v1h-1zM6 8h1v1h-1zM12 8h8v1h-8zM1 9h1v1h-1zM3 9h1v1h-1zM6 9h14v1h-14zM1 10h3v1h-3zM6 10h1v1h-1zM17 10h3v1h-3zM1 11h3v1h-3zM6 11h14v1h-14zM1 12h1v1h-1zM3 12h1v1h-1zM6 12h1v1h-1zM17 12h3v1h-3zM1 13h1v1h-1zM3 13h1v1h-1zM6 13h14v1h-14zM1 14h1v1h-1zM3 14h1v1h-1zM6 14h1v1h-1zM12 14h8v1h-8zM1 15h1v1h-1zM3 15h1v1h-1zM6 15h14v1h-14zM1 16h3v1h-3zM6 16h1v1h-1zM17 16h3v1h-3zM1 17h3v1h-3zM6 17h14v1h-14zM1 18h3v1h-3zM6 18h1v1h-1zM19 18h1v1h-1zM1 19h3v1h-3zM6 19h14v1h-14zM1 20h3v1h-3z'/%3E%3Cpath fill='%231C1A16' d='M1 0h20v1h-20zM0 1h1v1h-1zM4 1h18v1h-18zM0 2h1v1h-1zM4 2h2v1h-2zM20 2h2v1h-2zM0 3h1v1h-1zM4 3h2v1h-2zM20 3h2v1h-2zM0 4h1v1h-1zM4 4h2v1h-2zM7 4h12v1h-12zM20 4h2v1h-2zM0 5h1v1h-1zM4 5h2v1h-2zM20 5h2v1h-2zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h2v1h-2zM7 6h10v1h-10zM20 6h2v1h-2zM0 7h1v1h-1zM2 7h1v1h-1zM4 7h2v1h-2zM20 7h2v1h-2zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h2v1h-2zM7 8h5v1h-5zM20 8h2v1h-2zM0 9h1v1h-1zM2 9h1v1h-1zM4 9h2v1h-2zM20 9h2v1h-2zM0 10h1v1h-1zM4 10h2v1h-2zM7 10h10v1h-10zM20 10h2v1h-2zM0 11h1v1h-1zM4 11h2v1h-2zM20 11h2v1h-2zM0 12h1v1h-1zM2 12h1v1h-1zM4 12h2v1h-2zM7 12h10v1h-10zM20 12h2v1h-2zM0 13h1v1h-1zM2 13h1v1h-1zM4 13h2v1h-2zM20 13h2v1h-2zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h2v1h-2zM7 14h5v1h-5zM20 14h2v1h-2zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h2v1h-2zM20 15h2v1h-2zM0 16h1v1h-1zM4 16h2v1h-2zM7 16h10v1h-10zM20 16h2v1h-2zM0 17h1v1h-1zM4 17h2v1h-2zM20 17h2v1h-2zM0 18h1v1h-1zM4 18h2v1h-2zM7 18h12v1h-12zM20 18h2v1h-2zM0 19h1v1h-1zM4 19h2v1h-2zM20 19h2v1h-2zM0 20h1v1h-1zM4 20h18v1h-18zM1 21h20v1h-20z'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/libron-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/libron-bold.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face {
+  font-family: "Libron";
+  src: url("assets/fonts/libron-regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Libron";
+  src: url("assets/fonts/libron-bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --ink: #1C1A16;
+  --paper: #E9E0C8;
+  --px-bg: var(--paper);
+  --border: 2px;
+  --thick: 3px;
+  --shadow: 6px;
+  --radius: 12px;
+  --serif: "Libron", "Newsreader", Georgia, "Times New Roman", serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 64px;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  /* The Einktosh desktop: a 1-bit checkerboard, here in ink and beige. */
+  background-color: var(--paper);
+  background-image: conic-gradient(var(--ink) 25%, transparent 0 50%, var(--ink) 0 75%, transparent 0);
+  background-size: 10px 10px;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+}
+
+/* Pixel art is drawn cell by cell; never smoothed. */
+svg.px { display: block; shape-rendering: crispEdges; flex: none; }
+svg.px .i { fill: currentColor; }
+svg.px .p { fill: var(--px-bg); }
+svg.glyph { display: block; fill: currentColor; flex: none; }
+
+a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover, a:focus-visible {
+  background: var(--ink);
+  color: var(--paper);
+  --px-bg: var(--ink);
+  text-decoration: none;
+  outline: none;
+}
+:focus-visible { outline: var(--thick) solid var(--ink); outline-offset: 2px; }
+
+.skip {
+  position: absolute; left: 12px; top: -100px; z-index: 20;
+  background: var(--paper); border: var(--border) solid var(--ink); padding: 6px 12px; font-weight: 700;
+}
+.skip:focus { top: 8px; }
+
+/* ── Menu bar ─────────────────────────────────────────────── */
+.menubar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: stretch;
+  height: 44px;
+  padding: 0 10px;
+  background: var(--paper);
+  border-bottom: var(--border) solid var(--ink);
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 1;
+}
+.menubar a { text-decoration: none; display: flex; align-items: center; padding: 0 12px; }
+.menubar .cat { padding: 0 10px; }
+.menubar nav { display: flex; align-items: stretch; overflow-x: auto; scrollbar-width: none; min-width: 0; }
+.menubar nav::-webkit-scrollbar { display: none; }
+.menubar nav a { white-space: nowrap; }
+.menubar .right { margin-left: auto; display: flex; align-items: center; gap: 10px; padding: 0 8px 0 14px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* ── Windows ──────────────────────────────────────────────── */
+main { padding: 48px 20px 8px; }
+
+.window {
+  max-width: 1040px;
+  margin: 0 auto;
+  background: var(--paper);
+  border: var(--border) solid var(--ink);
+  box-shadow: var(--shadow) var(--shadow) 0 var(--ink);
+}
+.window + .window { margin-top: 56px; }
+
+.titlebar {
+  display: flex; align-items: center;
+  height: 33px;
+  padding: 0 8px;
+  border-bottom: var(--border) solid var(--ink);
+  /* Six 1-pixel stripes, as on the app's window title bars. */
+  background: var(--paper) repeating-linear-gradient(to bottom, var(--ink) 0 1px, transparent 1px 2px) 0 11px / 100% 11px no-repeat;
+}
+.titlebar .closebox { background: var(--paper); padding: 0 6px; display: flex; }
+.titlebar .closebox span { display: block; width: 15px; height: 15px; border: var(--border) solid var(--ink); background: var(--paper); }
+.titlebar .wtitle { margin: 0 auto; padding: 0 14px; background: var(--paper); font-weight: 700; font-size: 1.05rem; line-height: 33px; white-space: nowrap; }
+.titlebar .balance { width: 31px; }
+
+.wbody { padding: 44px 48px 40px; }
+
+p { margin: 0 0 14px; }
+strong { font-weight: 700; }
+.path { font-weight: 700; }
+
+.kicker { margin: 0; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+
+/* Section headings: a tile with a pixel icon, a number, a title. */
+h2.sh {
+  display: flex; align-items: center; gap: 16px;
+  margin: 0 0 18px;
+  font-size: 1.75rem; line-height: 1.2; font-weight: 700;
+}
+h2.sh .num { font-size: 0.8rem; letter-spacing: 0.12em; display: block; margin-bottom: 2px; }
+.tile {
+  display: flex; align-items: center; justify-content: center;
+  width: 56px; height: 56px; flex: none;
+  border: var(--border) solid var(--ink);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.tile .aa { font-size: 1.45rem; font-weight: 700; line-height: 1; letter-spacing: -0.02em; }
+.lede { font-size: 1.2rem; line-height: 1.6; margin: 0 0 30px; max-width: 46em; }
+
+/* ── Push buttons, as in the app's dialogs ────────────────── */
+.btn {
+  display: inline-flex; align-items: center; gap: 14px;
+  min-height: 50px; padding: 8px 24px;
+  border: var(--border) solid var(--ink);
+  border-radius: 12px;
+  background: var(--paper);
+  font-weight: 700; font-size: 1.1rem; line-height: 1.15;
+  text-decoration: none;
+}
+/* The default button wears a thick outer ring. */
+.btn.default { margin: 6px; box-shadow: 0 0 0 3px var(--paper), 0 0 0 6px var(--ink); }
+.btn:hover, .btn:focus-visible { background: var(--ink); color: var(--paper); --px-bg: var(--ink); }
+.btn .two { display: flex; flex-direction: column; text-align: left; }
+.btn .two small { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; }
+.btn .two span { font-size: 1.35rem; white-space: nowrap; }
+
+/* ── Hero ─────────────────────────────────────────────────── */
+.hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 44px; align-items: center; }
+.hero .brand { display: flex; align-items: center; gap: 18px; }
+.hero h1 { margin: 18px 0 16px; font-size: clamp(3rem, 8vw, 4.75rem); line-height: 0.95; font-weight: 700; letter-spacing: -0.02em; }
+.hero .lead { margin: 0 0 30px; font-size: 1.3rem; line-height: 1.5; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+.facts { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 28px 0 0; padding: 0; list-style: none; font-size: 1rem; }
+.facts li { display: flex; align-items: center; gap: 8px; }
+
+/* ── Screenshots ─────────────────────────────────────────── */
+.shot { margin: 0; text-align: center; }
+.shot img { display: block; width: 100%; max-width: 500px; height: auto; margin: 0 auto; }
+/* Captions look like a selected icon's label on the desktop. */
+.shot figcaption { margin-top: 14px; }
+.shot figcaption span { background: var(--ink); color: var(--paper); padding: 1px 10px; font-size: 1rem; font-weight: 700; }
+
+/* ── Feature grid ────────────────────────────────────────── */
+.features {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: var(--border) solid var(--ink); border-radius: var(--radius);
+}
+.features li { display: flex; gap: 20px; align-items: flex-start; padding: 26px 28px; }
+.features li:nth-child(n+3) { border-top: 1px dotted var(--ink); }
+.features li:nth-child(even) { border-left: 1px dotted var(--ink); }
+.features h3 { margin: 4px 0 6px; font-size: 1.25rem; line-height: 1.25; }
+.features p { margin: 0; font-size: 1.02rem; line-height: 1.55; }
+
+/* ── Reader ──────────────────────────────────────────────── */
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 44px; align-items: center; }
+ul.plain { margin: 0; padding-left: 0; list-style: none; }
+ul.plain > li { position: relative; padding-left: 26px; margin-bottom: 12px; }
+ul.plain > li::before {
+  content: ""; position: absolute; left: 4px; top: 0.62em;
+  width: 8px; height: 8px; background: var(--ink);
+}
+
+/* ── Privacy (group box with checks) ─────────────────────── */
+.group-box { border: var(--border) solid var(--ink); border-radius: var(--radius); padding: 6px 0; margin: 0 0 28px; }
+.checks { list-style: none; margin: 0; padding: 0; }
+.checks li { display: flex; gap: 16px; align-items: baseline; padding: 12px 22px; }
+.checks li + li { border-top: 1px dotted var(--ink); }
+.checks svg { position: relative; top: 1px; }
+
+/* ── Download dialog (double border) ─────────────────────── */
+.alert {
+  border: var(--border) solid var(--ink);
+  padding: 4px;
+  box-shadow: 4px 4px 0 var(--ink);
+  background: var(--paper);
+}
+.alert > .inner { border: var(--thick) solid var(--ink); padding: 32px 34px; }
+.get { display: flex; gap: 30px; align-items: center; }
+.get h2 { margin: 2px 0 8px; font-size: clamp(2rem, 5vw, 2.6rem); line-height: 1.05; }
+.get p { margin: 0 0 22px; font-size: 1.12rem; }
+
+.steps-label { margin: 40px 0 8px 6px; }
+.steps {
+  list-style: none; margin: 0; padding: 0; counter-reset: step;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: var(--border) solid var(--ink); border-radius: var(--radius);
+}
+.steps li { counter-increment: step; padding: 22px 24px; font-size: 1.02rem; line-height: 1.55; }
+.steps li + li { border-left: 1px dotted var(--ink); }
+.steps li::before {
+  content: counter(step);
+  display: flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; margin-bottom: 12px;
+  background: var(--ink); color: var(--paper);
+  border-radius: 8px; font-weight: 700; font-size: 1.1rem;
+}
+.steps h3 { margin: 0 0 4px; font-size: 1.2rem; line-height: 1.25; }
+.steps p { margin: 0; }
+
+/* ── Footer ──────────────────────────────────────────────── */
+.wfoot { border-top: var(--border) solid var(--ink); padding: 18px 48px 22px; font-size: 0.9rem; line-height: 1.55; }
+.wfoot p { margin: 0 0 6px; }
+
+/* ── Desktop icons under the windows ─────────────────────── */
+.desktop { display: flex; justify-content: center; flex-wrap: wrap; gap: 36px; padding: 48px 0 64px; margin: 0; list-style: none; }
+.desktop a { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; }
+.desktop a:hover, .desktop a:focus-visible { background: none; color: inherit; }
+.desktop .icon {
+  width: 66px; height: 66px; display: flex; align-items: center; justify-content: center;
+  background: var(--paper); border: var(--border) solid var(--ink); border-radius: 16px;
+}
+.desktop .label { background: var(--paper); padding: 0 6px; font-size: 1rem; line-height: 1.45; }
+.desktop a:hover .icon, .desktop a:focus-visible .icon,
+.desktop a:hover .label, .desktop a:focus-visible .label { background: var(--ink); color: var(--paper); --px-bg: var(--ink); }
+.desktop a:focus-visible .icon { outline: var(--thick) solid var(--ink); outline-offset: 3px; }
+
+/* ── Medium screens ──────────────────────────────────────── */
+@media (max-width: 860px) {
+  .hero, .split { grid-template-columns: 1fr; gap: 36px; }
+  .shot img { max-width: 440px; }
+  .split .shot { order: 2; }
+  .steps { grid-template-columns: 1fr; }
+  .steps li + li { border-left: 0; border-top: 1px dotted var(--ink); }
+}
+
+/* ── Small screens ───────────────────────────────────────── */
+@media (max-width: 700px) {
+  body { font-size: 1.0625rem; background-size: 8px 8px; }
+  main { padding: 22px 10px 4px; }
+  .window { box-shadow: 4px 4px 0 var(--ink); }
+  .window + .window { margin-top: 36px; }
+  .wbody { padding: 28px 20px 26px; }
+  .wfoot { padding: 16px 20px 20px; }
+  .hero .lead { font-size: 1.15rem; }
+  .hero .brand svg.px { width: 66px; height: 66px; }
+  .lede { font-size: 1.1rem; }
+  h2.sh { font-size: 1.4rem; gap: 12px; }
+  .tile { width: 46px; height: 46px; border-radius: 10px; }
+  .features { grid-template-columns: 1fr; }
+  .features li { padding: 20px 18px; gap: 16px; }
+  .features li:nth-child(n+2) { border-top: 1px dotted var(--ink); }
+  .features li:nth-child(even) { border-left: 0; }
+  .checks li { padding: 10px 16px; gap: 12px; }
+  .alert > .inner { padding: 22px 18px; }
+  .get { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .get > svg.px { width: 66px; height: 66px; }
+  .menubar { padding: 0 4px; font-size: 1rem; }
+  .menubar nav a { padding: 0 9px; }
+  .menubar .clock { display: none; }
+  .desktop { gap: 22px; padding: 36px 0 48px; }
+}
+@media (max-width: 480px) {
+  .menubar { font-size: 0.95rem; }
+  .menubar .cat { padding: 0 6px; }
+  .menubar nav a { padding: 0 6px; }
+  .btn .two span { font-size: 1.2rem; }
+}
+@media (max-width: 400px) {
+  .menubar nav a.wide { display: none; }
+}
+
+@media print {
+  body { background: #fff; font-size: 11pt; }
+  .menubar, .desktop, .skip, .titlebar { display: none; }
+  main { padding: 0; }
+  .window, .alert { box-shadow: none; }
+  .window + .window { margin-top: 24pt; }
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="menubar">
+  <a class="cat" href="#top" aria-label="Einktosh: back to the top"><svg class="px" width="24" height="24" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="i" d="M1,0h2v1h-2zM13,0h2v1h-2zM1,1h3v1h-3zM12,1h3v1h-3zM1,2h4v1h-4zM11,2h4v1h-4zM1,3h2v1h-2zM4,3h8v1h-8zM13,3h2v1h-2zM1,4h2v1h-2zM5,4h6v1h-6zM13,4h2v1h-2zM1,5h2v1h-2zM13,5h2v1h-2zM1,6h2v1h-2zM5,6h2v1h-2zM9,6h2v1h-2zM13,6h2v1h-2zM1,7h2v1h-2zM5,7h2v1h-2zM9,7h2v1h-2zM13,7h2v1h-2zM1,8h2v1h-2zM13,8h2v1h-2zM1,9h2v1h-2zM7,9h3v1h-3zM13,9h2v1h-2zM1,10h2v1h-2zM5,10h1v1h-1zM8,10h1v1h-1zM13,10h2v1h-2zM1,11h2v1h-2zM6,11h4v1h-4zM13,11h2v1h-2zM1,12h3v1h-3zM12,12h3v1h-3zM2,13h12v1h-12zM3,14h10v1h-10z"/></svg></a>
+  <nav aria-label="Sections">
+    <a href="#desktop">Desktop</a>
+    <a href="#reader">Reader</a>
+    <a class="wide" href="#privacy">Privacy</a>
+    <a href="#download">Download</a>
+  </nav>
+  <div class="right" aria-hidden="true"><span class="clock" id="clock"></span></div>
+</header>
+
+<main id="main">
+
+<!-- ═════════════ Window 1 · Hero ═════════════ -->
+<section class="window" aria-labelledby="hero-title">
+  <div class="titlebar" aria-hidden="true">
+    <span class="closebox"><span></span></span>
+    <span class="wtitle">Einktosh</span>
+    <span class="balance"></span>
+  </div>
+  <div class="wbody">
+    <div class="hero">
+      <div>
+        <div class="brand">
+          <svg class="px" width="88" height="88" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><path class="p" d="M1 1h3v1h-3zM1 2h3v1h-3zM6 2h14v1h-14zM1 3h3v1h-3zM6 3h14v1h-14zM1 4h3v1h-3zM6 4h1v1h-1zM19 4h1v1h-1zM1 5h3v1h-3zM6 5h14v1h-14zM1 6h1v1h-1zM3 6h1v1h-1zM6 6h1v1h-1zM17 6h3v1h-3zM1 7h1v1h-1zM3 7h1v1h-1zM6 7h14v1h-14zM1 8h1v1h-1zM3 8h1v1h-1zM6 8h1v1h-1zM12 8h8v1h-8zM1 9h1v1h-1zM3 9h1v1h-1zM6 9h14v1h-14zM1 10h3v1h-3zM6 10h1v1h-1zM17 10h3v1h-3zM1 11h3v1h-3zM6 11h14v1h-14zM1 12h1v1h-1zM3 12h1v1h-1zM6 12h1v1h-1zM17 12h3v1h-3zM1 13h1v1h-1zM3 13h1v1h-1zM6 13h14v1h-14zM1 14h1v1h-1zM3 14h1v1h-1zM6 14h1v1h-1zM12 14h8v1h-8zM1 15h1v1h-1zM3 15h1v1h-1zM6 15h14v1h-14zM1 16h3v1h-3zM6 16h1v1h-1zM17 16h3v1h-3zM1 17h3v1h-3zM6 17h14v1h-14zM1 18h3v1h-3zM6 18h1v1h-1zM19 18h1v1h-1zM1 19h3v1h-3zM6 19h14v1h-14zM1 20h3v1h-3z"/><path class="i" d="M1 0h20v1h-20zM0 1h1v1h-1zM4 1h18v1h-18zM0 2h1v1h-1zM4 2h2v1h-2zM20 2h2v1h-2zM0 3h1v1h-1zM4 3h2v1h-2zM20 3h2v1h-2zM0 4h1v1h-1zM4 4h2v1h-2zM7 4h12v1h-12zM20 4h2v1h-2zM0 5h1v1h-1zM4 5h2v1h-2zM20 5h2v1h-2zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h2v1h-2zM7 6h10v1h-10zM20 6h2v1h-2zM0 7h1v1h-1zM2 7h1v1h-1zM4 7h2v1h-2zM20 7h2v1h-2zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h2v1h-2zM7 8h5v1h-5zM20 8h2v1h-2zM0 9h1v1h-1zM2 9h1v1h-1zM4 9h2v1h-2zM20 9h2v1h-2zM0 10h1v1h-1zM4 10h2v1h-2zM7 10h10v1h-10zM20 10h2v1h-2zM0 11h1v1h-1zM4 11h2v1h-2zM20 11h2v1h-2zM0 12h1v1h-1zM2 12h1v1h-1zM4 12h2v1h-2zM7 12h10v1h-10zM20 12h2v1h-2zM0 13h1v1h-1zM2 13h1v1h-1zM4 13h2v1h-2zM20 13h2v1h-2zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h2v1h-2zM7 14h5v1h-5zM20 14h2v1h-2zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h2v1h-2zM20 15h2v1h-2zM0 16h1v1h-1zM4 16h2v1h-2zM7 16h10v1h-10zM20 16h2v1h-2zM0 17h1v1h-1zM4 17h2v1h-2zM20 17h2v1h-2zM0 18h1v1h-1zM4 18h2v1h-2zM7 18h12v1h-12zM20 18h2v1h-2zM0 19h1v1h-1zM4 19h2v1h-2zM20 19h2v1h-2zM0 20h1v1h-1zM4 20h18v1h-18zM1 21h20v1h-20z"/></svg>
+          <p class="kicker">For Android<br>Made for E-Ink</p>
+        </div>
+        <h1 id="hero-title">Einktosh</h1>
+        <p class="lead">A home screen and RSS reader for E-Ink devices. Einktosh turns your Android reader into a calm, black-and-white desktop, inspired by early Macintosh system software and classic e-reader pages.</p>
+        <div class="actions">
+
+          <!-- ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+               PLAY-STORE-LINK  (1 of 2) · Hero button
+               Replace  #PLAY-STORE-LINK  below with the Google Play address:
+               https://play.google.com/store/apps/details?id=com.cacaio.einktosh
+               ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼ -->
+          <a class="btn default" href="#PLAY-STORE-LINK">
+            <svg class="px" width="12" height="22" viewBox="0 0 6 11" aria-hidden="true" focusable="false"><path class="i" d="M0 0h1v1h-1zM0 1h2v1h-2zM0 2h3v1h-3zM0 3h4v1h-4zM0 4h5v1h-5zM0 5h6v1h-6zM0 6h5v1h-5zM0 7h4v1h-4zM0 8h3v1h-3zM0 9h2v1h-2zM0 10h1v1h-1z"/></svg>
+            <span class="two"><small>Get it on</small><span>Google Play</span></span>
+          </a>
+          <!-- ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲ end of PLAY-STORE-LINK (1 of 2) ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲ -->
+
+          <a class="btn" href="#desktop">See the features</a>
+        </div>
+        <ul class="facts" aria-label="At a glance">
+          <li><svg class="px" width="18" height="14" viewBox="0 0 9 7" aria-hidden="true" focusable="false"><path class="i" d="M8 0h1v1h-1zM7 1h2v1h-2zM0 2h1v1h-1zM6 2h2v1h-2zM0 3h2v1h-2zM5 3h2v1h-2zM1 4h2v1h-2zM4 4h2v1h-2zM2 5h3v1h-3zM3 6h1v1h-1z"/></svg>No ads</li>
+          <li><svg class="px" width="18" height="14" viewBox="0 0 9 7" aria-hidden="true" focusable="false"><path class="i" d="M8 0h1v1h-1zM7 1h2v1h-2zM0 2h1v1h-1zM6 2h2v1h-2zM0 3h2v1h-2zM5 3h2v1h-2zM1 4h2v1h-2zM4 4h2v1h-2zM2 5h3v1h-3zM3 6h1v1h-1z"/></svg>No account</li>
+          <li><svg class="px" width="18" height="14" viewBox="0 0 9 7" aria-hidden="true" focusable="false"><path class="i" d="M8 0h1v1h-1zM7 1h2v1h-2zM0 2h1v1h-1zM6 2h2v1h-2zM0 3h2v1h-2zM5 3h2v1h-2zM1 4h2v1h-2zM4 4h2v1h-2zM2 5h3v1h-3zM3 6h1v1h-1z"/></svg>No tracking</li>
+          <li><svg class="px" width="18" height="14" viewBox="0 0 9 7" aria-hidden="true" focusable="false"><path class="i" d="M8 0h1v1h-1zM7 1h2v1h-2zM0 2h1v1h-1zM6 2h2v1h-2zM0 3h2v1h-2zM5 3h2v1h-2zM1 4h2v1h-2zM4 4h2v1h-2zM2 5h3v1h-3zM3 6h1v1h-1z"/></svg>Android 11 or later</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="assets/home-screen.png" width="1056" height="1185" fetchpriority="high"
+             alt="Einktosh on an E-Ink tablet: a menu bar with File, Edit, View and Special, a grid of black-and-white app icons, and a dock on a checkerboard.">
+        <figcaption><span>Home screen</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ Window 2 · The desktop ═════════════ -->
+<section class="window" id="desktop" aria-labelledby="h-desktop">
+  <div class="titlebar" aria-hidden="true">
+    <span class="closebox"><span></span></span>
+    <span class="wtitle">The Desktop</span>
+    <span class="balance"></span>
+  </div>
+  <div class="wbody">
+    <h2 class="sh" id="h-desktop"><span class="tile"><svg class="px" width="36" height="36" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path class="i" d="M1,0h2v1h-2zM13,0h2v1h-2zM1,1h3v1h-3zM12,1h3v1h-3zM1,2h4v1h-4zM11,2h4v1h-4zM1,3h2v1h-2zM4,3h8v1h-8zM13,3h2v1h-2zM1,4h2v1h-2zM5,4h6v1h-6zM13,4h2v1h-2zM1,5h2v1h-2zM13,5h2v1h-2zM1,6h2v1h-2zM5,6h2v1h-2zM9,6h2v1h-2zM13,6h2v1h-2zM1,7h2v1h-2zM5,7h2v1h-2zM9,7h2v1h-2zM13,7h2v1h-2zM1,8h2v1h-2zM13,8h2v1h-2zM1,9h2v1h-2zM7,9h3v1h-3zM13,9h2v1h-2zM1,10h2v1h-2zM5,10h1v1h-1zM8,10h1v1h-1zM13,10h2v1h-2zM1,11h2v1h-2zM6,11h4v1h-4zM13,11h2v1h-2zM1,12h3v1h-3zM12,12h3v1h-3zM2,13h12v1h-12zM3,14h10v1h-10z"/></svg></span><span><span class="num">01</span>A launcher that stays calm</span></h2>
+    <p class="lede">Einktosh replaces your home screen with a monochrome desktop: a menu bar with File, Edit, View and Special, window-style dialogs, and app icons drawn in pure black and white. Every screen change is instant, so an E-Ink panel redraws once and stays sharp.</p>
+    <ul class="features">
+      <li>
+        <span class="tile"><svg class="px" width="33" height="33" viewBox="0 0 11 11" aria-hidden="true" focusable="false"><path class="i" d="M2 0h5v1h-5zM8 0h1v1h-1zM1 1h1v1h-1zM7 1h2v1h-2zM0 2h1v1h-1zM6 2h3v1h-3zM0 3h1v1h-1zM0 4h1v1h-1zM10 4h1v1h-1zM0 5h1v1h-1zM10 5h1v1h-1zM0 6h1v1h-1zM10 6h1v1h-1zM10 7h1v1h-1zM2 8h3v1h-3zM10 8h1v1h-1zM2 9h2v1h-2zM9 9h1v1h-1zM2 10h1v1h-1zM4 10h5v1h-5z"/></svg></span>
+        <div><h3>Made for E-Ink</h3><p>No animations anywhere. Each screen is drawn once, when its content is ready, and <span class="path">Special › Refresh Screen</span> clears ghosting on any panel.</p></div>
+      </li>
+      <li>
+        <span class="tile"><svg class="px" width="33" height="33" viewBox="0 0 11 11" aria-hidden="true" focusable="false"><path class="i" d="M0 0h3v1h-3zM4 0h3v1h-3zM8 0h3v1h-3zM0 1h3v1h-3zM4 1h3v1h-3zM8 1h3v1h-3zM0 2h3v1h-3zM4 2h3v1h-3zM8 2h3v1h-3zM0 4h3v1h-3zM4 4h3v1h-3zM8 4h3v1h-3zM0 5h3v1h-3zM4 5h3v1h-3zM8 5h3v1h-3zM0 6h3v1h-3zM4 6h3v1h-3zM8 6h3v1h-3zM0 8h3v1h-3zM4 8h3v1h-3zM8 8h3v1h-3zM0 9h3v1h-3zM4 9h3v1h-3zM8 9h3v1h-3zM0 10h3v1h-3zM4 10h3v1h-3zM8 10h3v1h-3z"/></svg></span>
+        <div><h3>Monochrome icons</h3><p>Apps’ own themed icons or a black-and-white conversion, with shapes, outlines, icon packs, custom pictures and per-app overrides.</p></div>
+      </li>
+      <li>
+        <span class="tile"><svg class="px" width="48" height="36" viewBox="0 0 16 12" aria-hidden="true" focusable="false"><path class="p" d="M2 1h5v1h-5zM1 3h14v1h-14zM1 4h14v1h-14zM1 5h14v1h-14zM1 6h14v1h-14zM1 7h14v1h-14zM1 8h14v1h-14zM1 9h14v1h-14zM1 10h14v1h-14z"/><path class="i" d="M2 0h5v1h-5zM1 1h1v1h-1zM7 1h1v1h-1zM0 2h16v1h-16zM0 3h1v1h-1zM15 3h1v1h-1zM0 4h1v1h-1zM15 4h1v1h-1zM0 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM15 8h1v1h-1zM0 9h1v1h-1zM15 9h1v1h-1zM0 10h1v1h-1zM15 10h1v1h-1zM0 11h16v1h-16z"/></svg></span>
+        <div><h3>Your desktop, your way</h3><p>Choose the grid, add pages and folders, fill the dock, and pick a solid gray or checkerboard desktop.</p></div>
+      </li>
+      <li>
+        <span class="tile"><svg class="px" width="39" height="30" viewBox="0 0 13 10" aria-hidden="true" focusable="false"><path class="p" d="M1 1h11v1h-11zM1 2h1v1h-1zM7 2h5v1h-5zM1 3h11v1h-11zM1 4h1v1h-1zM11 4h1v1h-1zM1 5h1v1h-1zM11 5h1v1h-1zM1 6h11v1h-11zM1 7h1v1h-1zM7 7h1v1h-1zM11 7h1v1h-1zM1 8h11v1h-11z"/><path class="i" d="M0 0h13v1h-13zM0 1h1v1h-1zM12 1h1v1h-1zM0 2h1v1h-1zM2 2h5v1h-5zM12 2h1v1h-1zM0 3h1v1h-1zM12 3h1v1h-1zM0 4h1v1h-1zM2 4h9v1h-9zM12 4h1v1h-1zM0 5h1v1h-1zM2 5h9v1h-9zM12 5h1v1h-1zM0 6h1v1h-1zM12 6h1v1h-1zM0 7h1v1h-1zM2 7h5v1h-5zM8 7h3v1h-3zM12 7h1v1h-1zM0 8h1v1h-1zM12 8h1v1h-1zM0 9h13v1h-13z"/></svg></span>
+        <div><h3>Widgets and shortcuts</h3><p>Place real Android widgets and app shortcuts beside your apps, plus a desktop shortcut that opens the Reader.</p></div>
+      </li>
+      <li>
+        <span class="tile"><span class="aa" aria-hidden="true">Aa</span></span>
+        <div><h3>Your fonts</h3><p>Set in the Libron typeface, or import your own font families with their real weights and styles, variable fonts included.</p></div>
+      </li>
+      <li>
+        <span class="tile"><svg class="px" width="36" height="36" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path class="p" d="M1 1h2v1h-2zM7 1h1v1h-1zM9 1h1v1h-1zM1 2h2v1h-2zM7 2h1v1h-1zM9 2h2v1h-2zM1 3h2v1h-2zM7 3h1v1h-1zM9 3h2v1h-2zM1 4h2v1h-2zM9 4h2v1h-2zM1 5h10v1h-10zM1 6h1v1h-1zM10 6h1v1h-1zM1 7h1v1h-1zM3 7h6v1h-6zM10 7h1v1h-1zM1 8h1v1h-1zM3 8h6v1h-6zM10 8h1v1h-1zM1 9h1v1h-1zM3 9h6v1h-6zM10 9h1v1h-1zM1 10h1v1h-1zM3 10h6v1h-6zM10 10h1v1h-1z"/><path class="i" d="M0 0h10v1h-10zM0 1h1v1h-1zM3 1h4v1h-4zM8 1h1v1h-1zM10 1h1v1h-1zM0 2h1v1h-1zM3 2h4v1h-4zM8 2h1v1h-1zM11 2h1v1h-1zM0 3h1v1h-1zM3 3h4v1h-4zM8 3h1v1h-1zM11 3h1v1h-1zM0 4h1v1h-1zM3 4h6v1h-6zM11 4h1v1h-1zM0 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM2 6h8v1h-8zM11 6h1v1h-1zM0 7h1v1h-1zM2 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM9 10h1v1h-1zM11 10h1v1h-1zM0 11h12v1h-12z"/></svg></span>
+        <div><h3>Backup &amp; Restore</h3><p>Save your whole launcher (layout, icons, fonts, feeds and settings) to one ZIP file, and restore it on another device.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═════════════ Window 3 · Reader ═════════════ -->
+<section class="window" id="reader" aria-labelledby="h-reader">
+  <div class="titlebar" aria-hidden="true">
+    <span class="closebox"><span></span></span>
+    <span class="wtitle">Reader</span>
+    <span class="balance"></span>
+  </div>
+  <div class="wbody">
+    <div class="split">
+      <figure class="shot">
+        <img src="assets/reader-page.png" width="1056" height="1185" loading="lazy"
+             alt="The Einktosh Reader on an E-Ink tablet: an “RSS Feed” front page listing news headlines with their source, a short summary and a thumbnail.">
+        <figcaption><span>Reader</span></figcaption>
+      </figure>
+      <div>
+        <h2 class="sh" id="h-reader"><span class="tile"><svg class="glyph" width="40" height="40" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><g transform="matrix(1.921464,0,0,1.908426,-114.012594,-241.774436)"><g transform="matrix(290.377641,0,0,290.377641,89,350)"><path d="M0.037,0.021C0.05,-0.006 0.068,-0.03 0.09,-0.053C0.112,-0.075 0.138,-0.093 0.167,-0.107L0.167,-0.265L0.138,-0.265C0.122,-0.265 0.109,-0.261 0.1,-0.252C0.092,-0.243 0.089,-0.231 0.092,-0.217L0.076,-0.217C0.069,-0.233 0.065,-0.249 0.065,-0.267C0.065,-0.293 0.071,-0.313 0.082,-0.326C0.093,-0.339 0.107,-0.348 0.123,-0.352C0.138,-0.356 0.153,-0.358 0.167,-0.358L0.167,-0.511C0.167,-0.524 0.164,-0.536 0.16,-0.546C0.155,-0.557 0.146,-0.562 0.133,-0.562C0.121,-0.562 0.112,-0.557 0.105,-0.549C0.098,-0.541 0.095,-0.531 0.095,-0.52L0.075,-0.52C0.076,-0.547 0.087,-0.572 0.108,-0.593C0.129,-0.614 0.155,-0.625 0.188,-0.625C0.2,-0.625 0.214,-0.622 0.229,-0.617C0.244,-0.611 0.257,-0.6 0.268,-0.585C0.278,-0.569 0.283,-0.545 0.283,-0.513L0.283,-0.5L0.317,-0.528L0.317,-0.618L0.341,-0.618L0.341,-0.547L0.446,-0.635L0.578,-0.454L0.457,-0.35C0.483,-0.339 0.502,-0.325 0.515,-0.307C0.528,-0.29 0.538,-0.271 0.545,-0.251C0.551,-0.23 0.556,-0.209 0.561,-0.188C0.565,-0.167 0.572,-0.146 0.58,-0.126C0.588,-0.107 0.601,-0.089 0.619,-0.074L0.677,-0.118L0.677,-0.093L0.549,0.008C0.526,-0.003 0.509,-0.018 0.498,-0.036C0.487,-0.055 0.478,-0.075 0.472,-0.096L0.339,0.009C0.334,0.005 0.324,-0.002 0.31,-0.01C0.295,-0.019 0.278,-0.027 0.258,-0.034C0.238,-0.041 0.215,-0.044 0.191,-0.044C0.161,-0.044 0.135,-0.038 0.113,-0.026C0.092,-0.014 0.075,0.002 0.062,0.021L0.037,0.021ZM0.366,-0.544L0.341,-0.522L0.341,-0.28L0.472,-0.393L0.366,-0.544ZM0.283,-0.131C0.294,-0.13 0.306,-0.129 0.317,-0.128L0.317,-0.501L0.283,-0.472L0.283,-0.131ZM0.426,-0.077L0.468,-0.111C0.461,-0.134 0.456,-0.157 0.45,-0.18C0.445,-0.202 0.436,-0.222 0.424,-0.239C0.412,-0.256 0.393,-0.267 0.368,-0.273L0.341,-0.251L0.341,-0.122C0.373,-0.113 0.401,-0.098 0.426,-0.077Z"/></g></g></svg></span><span><span class="num">02</span>The news, one swipe away</span></h2>
+        <p>Swipe right from the first desktop page to open the Reader: your RSS and Atom feeds laid out like a quiet front page, with headlines, sources, summaries and thumbnails.</p>
+        <ul class="plain">
+          <li><strong>Full articles.</strong> When a feed carries only a summary, Einktosh fetches the article’s text and shows it in its own clean reader.</li>
+          <li><strong>Offline reading.</strong> New articles can be saved during a refresh, ready to read without a connection.</li>
+          <li><strong>Scroll or turn pages.</strong> Read in one scrolling column, or page by page like an e-reader, with the ▲&nbsp;▼ buttons, side taps or the volume keys.</li>
+          <li><strong>Search, save and copy.</strong> Search your feeds, keep articles in Saved, and select and copy any text.</li>
+          <li><strong>Bring your feeds.</strong> Type a site’s address and Einktosh finds its feed, or import an OPML file from another reader.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════ Window 4 · Privacy ═════════════ -->
+<section class="window" id="privacy" aria-labelledby="h-privacy">
+  <div class="titlebar" aria-hidden="true">
+    <span class="closebox"><span></span></span>
+    <span class="wtitle">Privacy</span>
+    <span class="balance"></span>
+  </div>
+  <div class="wbody">
+    <h2 class="sh" id="h-privacy"><span class="tile"><svg class="px" width="33" height="39" viewBox="0 0 11 13" aria-hidden="true" focusable="false"><path class="p" d="M1 6h9v1h-9zM1 7h4v1h-4zM6 7h4v1h-4zM1 8h3v1h-3zM7 8h3v1h-3zM1 9h4v1h-4zM6 9h4v1h-4zM1 10h4v1h-4zM6 10h4v1h-4zM1 11h9v1h-9z"/><path class="i" d="M3 0h5v1h-5zM2 1h2v1h-2zM7 1h2v1h-2zM2 2h1v1h-1zM8 2h1v1h-1zM2 3h1v1h-1zM8 3h1v1h-1zM2 4h1v1h-1zM8 4h1v1h-1zM0 5h11v1h-11zM0 6h1v1h-1zM10 6h1v1h-1zM0 7h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM0 8h1v1h-1zM4 8h3v1h-3zM10 8h1v1h-1zM0 9h1v1h-1zM5 9h1v1h-1zM10 9h1v1h-1zM0 10h1v1h-1zM5 10h1v1h-1zM10 10h1v1h-1zM0 11h1v1h-1zM10 11h1v1h-1zM0 12h11v1h-11z"/></svg></span><span><span class="num">03</span>Your data stays on your device</span></h2>
+    <div class="group-box">
+      <ul class="checks">
+        <li><svg class="px" width="18" height="14" viewBox="0 0 9 7" aria-hidden="true" focusable="false"><path class="i" d="M8 0h1v1h-1zM7 1h2v1h-2zM0 2h1v1h-1zM6 2h2v1h-2zM0 3h2v1h-2zM5 3h2v1h-2zM1 4h2v1h-2zM4 4h2v1h-2zM2 5h3v1h-3zM3 6h1v1h-1z"/></svg><span><strong>No account</strong> and no sign-in. Einktosh never asks for your name, email or phone number.</span></li>
+        <li><svg class="px" width="18" height="14" viewBox="0 0 9 7" aria-hidden="true" focusable="false"><path class="i" d="M8 0h1v1h-1zM7 1h2v1h-2zM0 2h1v1h-1zM6 2h2v1h-2zM0 3h2v1h-2zM5 3h2v1h-2zM1 4h2v1h-2zM4 4h2v1h-2zM2 5h3v1h-3zM3 6h1v1h-1z"/></svg><span><strong>No ads, analytics, tracking or crash-reporting tools</strong>, and no advertising ID.</span></li>
+        <li><svg class="px" width="18" height="14" viewBox="0 0 9 7" aria-hidden="true" focusable="false"><path class="i" d="M8 0h1v1h-1zM7 1h2v1h-2zM0 2h1v1h-1zM6 2h2v1h-2zM0 3h2v1h-2zM5 3h2v1h-2zM1 4h2v1h-2zM4 4h2v1h-2zM2 5h3v1h-3zM3 6h1v1h-1z"/></svg><span><strong>Nothing is sent to the developer.</strong> Einktosh has no server of its own.</span></li>
+        <li><svg class="px" width="18" height="14" viewBox="0 0 9 7" aria-hidden="true" focusable="false"><path class="i" d="M8 0h1v1h-1zM7 1h2v1h-2zM0 2h1v1h-1zM6 2h2v1h-2zM0 3h2v1h-2zM5 3h2v1h-2zM1 4h2v1h-2zM4 4h2v1h-2zM2 5h3v1h-3zM3 6h1v1h-1z"/></svg><span><strong>Only the Reader goes online</strong>, to fetch your feeds and articles directly from the websites that publish them.</span></li>
+      </ul>
+    </div>
+    <a class="btn" href="privacy-policy.html"><svg class="px" width="22" height="26" viewBox="0 0 11 13" aria-hidden="true" focusable="false"><path class="p" d="M1 1h6v1h-6zM1 2h6v1h-6zM8 2h1v1h-1zM1 3h6v1h-6zM1 4h1v1h-1zM7 4h3v1h-3zM1 5h9v1h-9zM1 6h1v1h-1zM9 6h1v1h-1zM1 7h9v1h-9zM1 8h1v1h-1zM9 8h1v1h-1zM1 9h9v1h-9zM1 10h1v1h-1zM6 10h4v1h-4zM1 11h9v1h-9z"/><path class="i" d="M0 0h8v1h-8zM0 1h1v1h-1zM7 1h2v1h-2zM0 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM0 3h1v1h-1zM7 3h4v1h-4zM0 4h1v1h-1zM2 4h5v1h-5zM10 4h1v1h-1zM0 5h1v1h-1zM10 5h1v1h-1zM0 6h1v1h-1zM2 6h7v1h-7zM10 6h1v1h-1zM0 7h1v1h-1zM10 7h1v1h-1zM0 8h1v1h-1zM2 8h7v1h-7zM10 8h1v1h-1zM0 9h1v1h-1zM10 9h1v1h-1zM0 10h1v1h-1zM2 10h4v1h-4zM10 10h1v1h-1zM0 11h1v1h-1zM10 11h1v1h-1zM0 12h11v1h-11z"/></svg>Read the Privacy Policy</a>
+  </div>
+</section>
+
+<!-- ═════════════ Window 5 · Download ═════════════ -->
+<section class="window" id="download" aria-labelledby="h-download">
+  <div class="titlebar" aria-hidden="true">
+    <span class="closebox"><span></span></span>
+    <span class="wtitle">Get Einktosh</span>
+    <span class="balance"></span>
+  </div>
+  <div class="wbody">
+    <div class="alert">
+      <div class="inner get">
+        <svg class="px" width="88" height="88" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><path class="p" d="M1 1h3v1h-3zM1 2h3v1h-3zM6 2h14v1h-14zM1 3h3v1h-3zM6 3h14v1h-14zM1 4h3v1h-3zM6 4h1v1h-1zM19 4h1v1h-1zM1 5h3v1h-3zM6 5h14v1h-14zM1 6h1v1h-1zM3 6h1v1h-1zM6 6h1v1h-1zM17 6h3v1h-3zM1 7h1v1h-1zM3 7h1v1h-1zM6 7h14v1h-14zM1 8h1v1h-1zM3 8h1v1h-1zM6 8h1v1h-1zM12 8h8v1h-8zM1 9h1v1h-1zM3 9h1v1h-1zM6 9h14v1h-14zM1 10h3v1h-3zM6 10h1v1h-1zM17 10h3v1h-3zM1 11h3v1h-3zM6 11h14v1h-14zM1 12h1v1h-1zM3 12h1v1h-1zM6 12h1v1h-1zM17 12h3v1h-3zM1 13h1v1h-1zM3 13h1v1h-1zM6 13h14v1h-14zM1 14h1v1h-1zM3 14h1v1h-1zM6 14h1v1h-1zM12 14h8v1h-8zM1 15h1v1h-1zM3 15h1v1h-1zM6 15h14v1h-14zM1 16h3v1h-3zM6 16h1v1h-1zM17 16h3v1h-3zM1 17h3v1h-3zM6 17h14v1h-14zM1 18h3v1h-3zM6 18h1v1h-1zM19 18h1v1h-1zM1 19h3v1h-3zM6 19h14v1h-14zM1 20h3v1h-3z"/><path class="i" d="M1 0h20v1h-20zM0 1h1v1h-1zM4 1h18v1h-18zM0 2h1v1h-1zM4 2h2v1h-2zM20 2h2v1h-2zM0 3h1v1h-1zM4 3h2v1h-2zM20 3h2v1h-2zM0 4h1v1h-1zM4 4h2v1h-2zM7 4h12v1h-12zM20 4h2v1h-2zM0 5h1v1h-1zM4 5h2v1h-2zM20 5h2v1h-2zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h2v1h-2zM7 6h10v1h-10zM20 6h2v1h-2zM0 7h1v1h-1zM2 7h1v1h-1zM4 7h2v1h-2zM20 7h2v1h-2zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h2v1h-2zM7 8h5v1h-5zM20 8h2v1h-2zM0 9h1v1h-1zM2 9h1v1h-1zM4 9h2v1h-2zM20 9h2v1h-2zM0 10h1v1h-1zM4 10h2v1h-2zM7 10h10v1h-10zM20 10h2v1h-2zM0 11h1v1h-1zM4 11h2v1h-2zM20 11h2v1h-2zM0 12h1v1h-1zM2 12h1v1h-1zM4 12h2v1h-2zM7 12h10v1h-10zM20 12h2v1h-2zM0 13h1v1h-1zM2 13h1v1h-1zM4 13h2v1h-2zM20 13h2v1h-2zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h2v1h-2zM7 14h5v1h-5zM20 14h2v1h-2zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h2v1h-2zM20 15h2v1h-2zM0 16h1v1h-1zM4 16h2v1h-2zM7 16h10v1h-10zM20 16h2v1h-2zM0 17h1v1h-1zM4 17h2v1h-2zM20 17h2v1h-2zM0 18h1v1h-1zM4 18h2v1h-2zM7 18h12v1h-12zM20 18h2v1h-2zM0 19h1v1h-1zM4 19h2v1h-2zM20 19h2v1h-2zM0 20h1v1h-1zM4 20h18v1h-18zM1 21h20v1h-20z"/></svg>
+        <div>
+          <p class="kicker">Download</p>
+          <h2 id="h-download">Get Einktosh</h2>
+          <p>Install Einktosh from Google Play. It needs Android 11 or later and works on any Android device, but it is designed for E-Ink screens.</p>
+
+          <!-- ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+               PLAY-STORE-LINK  (2 of 2) · Download button
+               Replace  #PLAY-STORE-LINK  below with the Google Play address:
+               https://play.google.com/store/apps/details?id=com.cacaio.einktosh
+               ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼ -->
+          <a class="btn default" href="#PLAY-STORE-LINK">
+            <svg class="px" width="12" height="22" viewBox="0 0 6 11" aria-hidden="true" focusable="false"><path class="i" d="M0 0h1v1h-1zM0 1h2v1h-2zM0 2h3v1h-3zM0 3h4v1h-4zM0 4h5v1h-5zM0 5h6v1h-6zM0 6h5v1h-5zM0 7h4v1h-4zM0 8h3v1h-3zM0 9h2v1h-2zM0 10h1v1h-1z"/></svg>
+            <span class="two"><small>Get it on</small><span>Google Play</span></span>
+          </a>
+          <!-- ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲ end of PLAY-STORE-LINK (2 of 2) ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲ -->
+
+        </div>
+      </div>
+    </div>
+
+    <h3 class="kicker steps-label">Getting started</h3>
+    <ol class="steps">
+      <li><h3>Install</h3><p>Get Einktosh from Google Play.</p></li>
+      <li><h3>Make it your Home app</h3><p>Press Home and choose Einktosh, or use <span class="path">Einktosh Settings › System › Set as Default Launcher</span>.</p></li>
+      <li><h3>Add your feeds</h3><p>Open <span class="path">Einktosh Settings › Reader</span>, add a site or import an OPML file, then swipe right to read.</p></li>
+    </ol>
+  </div>
+
+  <footer class="wfoot">
+    <p>© 2026 Cacaio. Einktosh is an independent app. Android and Google Play are trademarks of Google LLC.</p>
+    <p>Set in Libron © 2026 Nico Verbruggen, derived from Readerly and Newsreader © 2020 The Newsreader Project Authors, used under the <a href="https://openfontlicense.org">SIL Open Font License 1.1</a>.</p>
+  </footer>
+</section>
+
+<ul class="desktop" aria-label="Shortcuts">
+  <li><a href="#top"><span class="icon"><svg class="px" width="36" height="20" viewBox="0 0 9 5" aria-hidden="true" focusable="false"><path class="i" d="M4 0h1v1h-1zM3 1h3v1h-3zM2 2h5v1h-5zM1 3h7v1h-7zM0 4h9v1h-9z"/></svg></span><span class="label">Top</span></a></li>
+  <li><a href="privacy-policy.html"><span class="icon"><svg class="px" width="33" height="39" viewBox="0 0 11 13" aria-hidden="true" focusable="false"><path class="p" d="M1 6h9v1h-9zM1 7h4v1h-4zM6 7h4v1h-4zM1 8h3v1h-3zM7 8h3v1h-3zM1 9h4v1h-4zM6 9h4v1h-4zM1 10h4v1h-4zM6 10h4v1h-4zM1 11h9v1h-9z"/><path class="i" d="M3 0h5v1h-5zM2 1h2v1h-2zM7 1h2v1h-2zM2 2h1v1h-1zM8 2h1v1h-1zM2 3h1v1h-1zM8 3h1v1h-1zM2 4h1v1h-1zM8 4h1v1h-1zM0 5h11v1h-11zM0 6h1v1h-1zM10 6h1v1h-1zM0 7h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM0 8h1v1h-1zM4 8h3v1h-3zM10 8h1v1h-1zM0 9h1v1h-1zM5 9h1v1h-1zM10 9h1v1h-1zM0 10h1v1h-1zM5 10h1v1h-1zM10 10h1v1h-1zM0 11h1v1h-1zM10 11h1v1h-1zM0 12h11v1h-11z"/></svg></span><span class="label">Privacy</span></a></li>
+  <li><a href="mailto:cacaiodev@gmail.com?subject=Einktosh"><span class="icon"><svg class="px" width="39" height="27" viewBox="0 0 13 9" aria-hidden="true" focusable="false"><path class="p" d="M2 1h9v1h-9zM1 2h1v1h-1zM3 2h7v1h-7zM11 2h1v1h-1zM1 3h2v1h-2zM4 3h5v1h-5zM10 3h2v1h-2zM1 4h3v1h-3zM5 4h3v1h-3zM9 4h3v1h-3zM1 5h4v1h-4zM8 5h4v1h-4zM1 6h11v1h-11zM1 7h11v1h-11z"/><path class="i" d="M0 0h13v1h-13zM0 1h2v1h-2zM11 1h2v1h-2zM0 2h1v1h-1zM2 2h1v1h-1zM10 2h1v1h-1zM12 2h1v1h-1zM0 3h1v1h-1zM3 3h1v1h-1zM9 3h1v1h-1zM12 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM12 4h1v1h-1zM0 5h1v1h-1zM5 5h3v1h-3zM12 5h1v1h-1zM0 6h1v1h-1zM12 6h1v1h-1zM0 7h1v1h-1zM12 7h1v1h-1zM0 8h13v1h-13z"/></svg></span><span class="label">Email</span></a></li>
+  <li><a href="https://github.com/Cacaioo"><span class="icon"><svg class="px" width="44" height="44" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><path class="p" d="M1 1h3v1h-3zM1 2h3v1h-3zM6 2h14v1h-14zM1 3h3v1h-3zM6 3h14v1h-14zM1 4h3v1h-3zM6 4h1v1h-1zM19 4h1v1h-1zM1 5h3v1h-3zM6 5h14v1h-14zM1 6h1v1h-1zM3 6h1v1h-1zM6 6h1v1h-1zM17 6h3v1h-3zM1 7h1v1h-1zM3 7h1v1h-1zM6 7h14v1h-14zM1 8h1v1h-1zM3 8h1v1h-1zM6 8h1v1h-1zM12 8h8v1h-8zM1 9h1v1h-1zM3 9h1v1h-1zM6 9h14v1h-14zM1 10h3v1h-3zM6 10h1v1h-1zM17 10h3v1h-3zM1 11h3v1h-3zM6 11h14v1h-14zM1 12h1v1h-1zM3 12h1v1h-1zM6 12h1v1h-1zM17 12h3v1h-3zM1 13h1v1h-1zM3 13h1v1h-1zM6 13h14v1h-14zM1 14h1v1h-1zM3 14h1v1h-1zM6 14h1v1h-1zM12 14h8v1h-8zM1 15h1v1h-1zM3 15h1v1h-1zM6 15h14v1h-14zM1 16h3v1h-3zM6 16h1v1h-1zM17 16h3v1h-3zM1 17h3v1h-3zM6 17h14v1h-14zM1 18h3v1h-3zM6 18h1v1h-1zM19 18h1v1h-1zM1 19h3v1h-3zM6 19h14v1h-14zM1 20h3v1h-3z"/><path class="i" d="M1 0h20v1h-20zM0 1h1v1h-1zM4 1h18v1h-18zM0 2h1v1h-1zM4 2h2v1h-2zM20 2h2v1h-2zM0 3h1v1h-1zM4 3h2v1h-2zM20 3h2v1h-2zM0 4h1v1h-1zM4 4h2v1h-2zM7 4h12v1h-12zM20 4h2v1h-2zM0 5h1v1h-1zM4 5h2v1h-2zM20 5h2v1h-2zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h2v1h-2zM7 6h10v1h-10zM20 6h2v1h-2zM0 7h1v1h-1zM2 7h1v1h-1zM4 7h2v1h-2zM20 7h2v1h-2zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h2v1h-2zM7 8h5v1h-5zM20 8h2v1h-2zM0 9h1v1h-1zM2 9h1v1h-1zM4 9h2v1h-2zM20 9h2v1h-2zM0 10h1v1h-1zM4 10h2v1h-2zM7 10h10v1h-10zM20 10h2v1h-2zM0 11h1v1h-1zM4 11h2v1h-2zM20 11h2v1h-2zM0 12h1v1h-1zM2 12h1v1h-1zM4 12h2v1h-2zM7 12h10v1h-10zM20 12h2v1h-2zM0 13h1v1h-1zM2 13h1v1h-1zM4 13h2v1h-2zM20 13h2v1h-2zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h2v1h-2zM7 14h5v1h-5zM20 14h2v1h-2zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h2v1h-2zM20 15h2v1h-2zM0 16h1v1h-1zM4 16h2v1h-2zM7 16h10v1h-10zM20 16h2v1h-2zM0 17h1v1h-1zM4 17h2v1h-2zM20 17h2v1h-2zM0 18h1v1h-1zM4 18h2v1h-2zM7 18h12v1h-12zM20 18h2v1h-2zM0 19h1v1h-1zM4 19h2v1h-2zM20 19h2v1h-2zM0 20h1v1h-1zM4 20h18v1h-18zM1 21h20v1h-20z"/></svg></span><span class="label">Developer</span></a></li>
+</ul>
+</main>
+
+<script>
+(function () {
+  var el = document.getElementById("clock");
+  if (!el) return;
+  function tick() {
+    el.textContent = new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+  }
+  tick();
+  setInterval(tick, 15000);
+})();
+</script>
+</body>
+</html>
